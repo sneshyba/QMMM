@@ -1,5 +1,5 @@
 22
-frame 0 | Written by MDAnalysis XYZWriter (release 2.10.0)
+frame 0 | Written by MDAnalysis XYZWriter (release 2.11.0)
        O    -2.65656    0.07148   -0.07281
        H    -3.60798    0.16705   -0.05170
        C     0.28626   -0.49149   -0.18123
@@ -23,7 +23,7 @@ frame 0 | Written by MDAnalysis XYZWriter (release 2.10.0)
        H    -1.88060   -2.55684   -1.31070
        H    -2.27192   -1.02189   -1.10860
 22
-frame 0 | Written by MDAnalysis XYZWriter (release 2.10.0)
+frame 0 | Written by MDAnalysis XYZWriter (release 2.11.0)
        O    -1.88838    0.88783   -0.39533
        H    -2.75340    1.25672   -0.54167
        C     0.66483   -0.55577   -0.19570
